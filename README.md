@@ -161,6 +161,7 @@ Controlling SOPs, work instructions, engineering change orders, and audit eviden
 * **[Open QMS (IridiumSoftware)](https://github.com/IridiumSoftware/OpenQMS)** — Git-native QMS documentation builder converting Markdown/YAML into versioned PDF compliance manuals with clause traceability matrices.
 * **[Documenso](https://github.com/Documenso/documenso)** — Self-hosted digital signature engine for 21 CFR Part 11 compliant sign-offs.
 * **[Quarto](https://github.com/quarto-dev/quarto-cli)** — Automated publishing engine for printing technical work instructions and quality standard operating procedures.
+* **[China Manufacturing Knowledge Base (v0.1 Draft)](https://github.com/life908/china-manufacturing-knowledge-base)** — Open CC BY 4.0 bilingual quality, export compliance, and inspection reference covering 51 Chinese manufacturing sectors (`GB/T 4754-2017`), with static English KB packs at [zhizaofde.com/en/kb/](https://zhizaofde.com/en/kb/) and deterministic [PPAP 18-element consistency checklists](https://zhizaofde.com/en/scenarios/automotive-ppap-18-elements-consistency-check/) (unverified plant metrics withheld pending audit).
 
 ---
 
